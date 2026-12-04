@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:Bezirksausschuss XII-Münchener Straße (öffentlich)
 DTSTART;VALUE=DATE-TIME:20261208T193000
 DTEND;VALUE=DATE-TIME:20261208T213000
-DTSTAMP;VALUE=DATE-TIME:20261203T050022Z
+DTSTAMP;VALUE=DATE-TIME:20261204T050021Z
 UID:6e1541d3dfb8d3e1d928884f7683fc61@bezirksausschuesse-ingolstadt
 DESCRIPTION:Quelle: https://www.ingolstadt.de/sessionnetbza/info.php
 LOCATION:Gaststätte Peterwirt\, Dorfstraße 2\, 85051 Ingolstadt
