@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:Bezirksausschuss XI-Friedrichshofen/Hollerstauden (öffentlich)
 DTSTART;VALUE=DATE-TIME:20261208T190000
 DTEND;VALUE=DATE-TIME:20261208T210000
-DTSTAMP;VALUE=DATE-TIME:20261206T050015Z
+DTSTAMP;VALUE=DATE-TIME:20261207T050014Z
 UID:27688da3386627f4b05711e56a1b3bc4@bezirksausschuesse-ingolstadt
 DESCRIPTION:Quelle: https://www.ingolstadt.de/sessionnetbza/info.php
 LOCATION:Thomaskirche\, Buchenweg 4\, 85049 Ingolstadt
@@ -16,7 +16,7 @@ BEGIN:VEVENT
 SUMMARY:Bezirksausschuss XII-Münchener Straße (öffentlich)
 DTSTART;VALUE=DATE-TIME:20261208T193000
 DTEND;VALUE=DATE-TIME:20261208T213000
-DTSTAMP;VALUE=DATE-TIME:20261206T050015Z
+DTSTAMP;VALUE=DATE-TIME:20261207T050014Z
 UID:6e1541d3dfb8d3e1d928884f7683fc61@bezirksausschuesse-ingolstadt
 DESCRIPTION:Quelle: https://www.ingolstadt.de/sessionnetbza/info.php
 LOCATION:Gaststätte Peterwirt\, Dorfstraße 2\, 85051 Ingolstadt
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Bezirksausschuss IV-Südost (öffentlich)
 DTSTART;VALUE=DATE-TIME:20261217T190000
 DTEND;VALUE=DATE-TIME:20261217T210000
-DTSTAMP;VALUE=DATE-TIME:20261206T050015Z
+DTSTAMP;VALUE=DATE-TIME:20261207T050014Z
 UID:5be4f6a3ef744d7a70b4c6b2093cda5e@bezirksausschuesse-ingolstadt
 DESCRIPTION:Quelle: https://www.ingolstadt.de/sessionnetbza/info.php
 LOCATION:Marieluise-Fleißer-Mittelschule\, Asamstr.57\, 85053 Ingolstadt
@@ -34,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:Bezirksausschuss I-Mitte (öffentlich)
 DTSTART;VALUE=DATE-TIME:20261201T173000
 DTEND;VALUE=DATE-TIME:20261201T193000
-DTSTAMP;VALUE=DATE-TIME:20261206T050015Z
+DTSTAMP;VALUE=DATE-TIME:20261207T050014Z
 UID:d7f213c705b407bb79edf8e9a2296a75@bezirksausschuesse-ingolstadt
 DESCRIPTION:Quelle: https://www.ingolstadt.de/sessionnetbza/info.php
 END:VEVENT
