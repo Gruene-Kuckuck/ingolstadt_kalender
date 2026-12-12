@@ -5,10 +5,12 @@ X-WR-CALNAME:Bezirksausschuss V-Südwest (Ingolstadt)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 SUMMARY:Bezirksausschuss V-Südwest (öffentlich)
-DTSTART;VALUE=DATE-TIME:20261027T193000
-DTEND;VALUE=DATE-TIME:20261027T213000
-DTSTAMP;VALUE=DATE-TIME:20261031T050024Z
-UID:f9d32dc34c236ac3aace007b19783659@bezirksausschuesse-ingolstadt
+DTSTART;VALUE=DATE-TIME:20261222T190000
+DTEND;VALUE=DATE-TIME:20261222T210000
+DTSTAMP;VALUE=DATE-TIME:20261212T050019Z
+UID:798ac6a83ac9aac831307684b898e81a@bezirksausschuesse-ingolstadt
 DESCRIPTION:Quelle: https://www.ingolstadt.de/sessionnetbza/info.php
+LOCATION:Vereinsheim der Eigenheimervereinigung Ingolstadt e.V.\, Schroben
+ hausener Straße 6\, 85051 Ingolstadt
 END:VEVENT
 END:VCALENDAR
